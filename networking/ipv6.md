@@ -100,6 +100,8 @@ A full list is maintained by [IANA](https://www.iana.org/assignments/ipv6-multic
 
 You can actually ping these addresses, e.g. `ping ff02::1`
 
+If your Linux `ping` refuses to send to a link-local scope address, append the outgoing interface as a scope ID, e.g. `ping ff02::1%eth0` (replace `eth0` with your interface name, found via `ip -br addr`).
+
 ## ICMP Message Types
 
 ICMP does not use ports in order to communicate, but rather **types**. Critical/important types have numbers ranging from 1-127, while informational types have the numbers 128 and above. Each **type** can have subtypes or rather **codes** that can be used for further specifications.  
